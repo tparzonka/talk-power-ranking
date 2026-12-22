@@ -23,108 +23,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:talk-236998@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20261119T193000
-DTEND;TZID=Europe/Warsaw:20261119T204500
-SUMMARY:TALK: vs SOLNO
-LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
- aldzka 33a\, 87-100 Toruń
-DESCRIPTION:5. kolejka: QUANTUM HOOP – SOLNO.\nMapa: https://www.google.c
- om/maps/place//data=!4m2!3m1!1s0x47033457d1e9ce81:0xa9b5423d843a0ac2
-URL:https://talk.finteractive.pl/mecz/236998/quantum-hoop---solno.html
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:talk-237007@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20261123T193000
-DTEND;TZID=Europe/Warsaw:20261123T204500
-SUMMARY:TALK: vs LUCKY BASTARDS
-LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
- aldzka 33a\, 87-100 Toruń
-DESCRIPTION:6. kolejka: QUANTUM HOOP – LUCKY BASTARDS.\nMapa: https://www
- .google.com/maps/place//data=!4m2!3m1!1s0x47033457d1e9ce81:0xa9b5423d843a0
- ac2
-URL:https://talk.finteractive.pl/mecz/237007/quantum-hoop---lucky-bastards.
- html
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:talk-237016@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20261130T204500
-DTEND;TZID=Europe/Warsaw:20261130T220000
-SUMMARY:TALK: vs TS OPATRUNKI
-LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
- aldzka 33a\, 87-100 Toruń
-DESCRIPTION:7. kolejka: QUANTUM HOOP – TS OPATRUNKI.\nMapa: https://www.g
- oogle.com/maps/place//data=!4m2!3m1!1s0x47033457d1e9ce81:0xa9b5423d843a0ac
- 2
-URL:https://talk.finteractive.pl/mecz/237016/quantum-hoop---ts-opatrunki.ht
- ml
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:talk-237025@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20261209T204500
-DTEND;TZID=Europe/Warsaw:20261209T220000
-SUMMARY:TALK: vs Gran Torino BHC
-LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
- aldzka 33a\, 87-100 Toruń
-DESCRIPTION:8. kolejka: QUANTUM HOOP – Gran Torino BHC.\nMapa: https://ww
- w.google.com/maps/place//data=!4m2!3m1!1s0x47033457d1e9ce81:0xa9b5423d843a
- 0ac2
-URL:https://talk.finteractive.pl/mecz/237025/quantum-hoop---gran-torino-bhc
- .html
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:talk-237034@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20261214T204500
-DTEND;TZID=Europe/Warsaw:20261214T220000
-SUMMARY:TALK: vs CP MEDICA
-LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
- aldzka 33a\, 87-100 Toruń
-DESCRIPTION:9. kolejka: QUANTUM HOOP – CP MEDICA.\nMapa: https://www.goog
- le.com/maps/place//data=!4m2!3m1!1s0x47033457d1e9ce81:0xa9b5423d843a0ac2
-URL:https://talk.finteractive.pl/mecz/237034/quantum-hoop---cp-medica.html
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:talk-237043@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20261221T204500
-DTEND;TZID=Europe/Warsaw:20261221T220000
-SUMMARY:TALK: vs STORK
-LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
- aldzka 33a\, 87-100 Toruń
-DESCRIPTION:10. kolejka: QUANTUM HOOP – STORK.\nMapa: https://www.google.
- com/maps/place//data=!4m2!3m1!1s0x47033457d1e9ce81:0xa9b5423d843a0ac2
-URL:https://talk.finteractive.pl/mecz/237043/quantum-hoop---stork.html
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:talk-236980@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:TBD TALK: vs JAWOR
+DTSTAMP:20261222T073734Z
+DTSTART;TZID=Europe/Warsaw:20270108T204500
+DTEND;TZID=Europe/Warsaw:20270108T220000
+SUMMARY:TALK: vs JAWOR
 LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
  aldzka 33a\, 87-100 Toruń
-DESCRIPTION:3. kolejka. Mecz przełożony\, termin do ustalenia (data 31.12
-  to wpis zastępczy).\nMapa: https://www.google.com/maps/place//data=!4m2!
- 3m1!1s0x47033457d1e9ce81:0xa9b5423d843a0ac2
+DESCRIPTION:3. kolejka: JAWOR – QUANTUM HOOP.\nMapa: https://www.google.c
+ om/maps/place//data=!4m2!3m1!1s0x47033457d1e9ce81:0xa9b5423d843a0ac2
 URL:https://talk.finteractive.pl/mecz/236980/jawor---quantum-hoop.html
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:talk-237051@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20270113T193000
-DTEND;TZID=Europe/Warsaw:20270113T204500
+DTSTAMP:20261222T073734Z
+DTSTART;TZID=Europe/Warsaw:20270113T204500
+DTEND;TZID=Europe/Warsaw:20270113T220000
 SUMMARY:TALK: vs BARDZO NAM PRZYKRO
 LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
  aldzka 33a\, 87-100 Toruń
@@ -137,7 +52,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:talk-237058@quantum-hoop
-DTSTAMP:20261122T110151Z
+DTSTAMP:20261222T073734Z
 DTSTART;TZID=Europe/Warsaw:20270121T204500
 DTEND;TZID=Europe/Warsaw:20270121T220000
 SUMMARY:TALK: vs SMAKOSZE
@@ -150,9 +65,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:talk-237065@quantum-hoop
-DTSTAMP:20261122T110151Z
-DTSTART;TZID=Europe/Warsaw:20270128T193000
-DTEND;TZID=Europe/Warsaw:20270128T204500
+DTSTAMP:20261222T073734Z
+DTSTART;TZID=Europe/Warsaw:20270128T204500
+DTEND;TZID=Europe/Warsaw:20270128T220000
 SUMMARY:TALK: vs GOOD FATHER BARBER
 LOCATION:Hala sportowa Zespołu Szkół Przemysłu Spożywczego\, ul. Grunw
  aldzka 33a\, 87-100 Toruń
@@ -165,7 +80,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:talk-237080@quantum-hoop
-DTSTAMP:20261122T110151Z
+DTSTAMP:20261222T073734Z
 DTSTART;TZID=Europe/Warsaw:20270211T193000
 DTEND;TZID=Europe/Warsaw:20270211T204500
 SUMMARY:TALK: vs Image Basket Talent
@@ -180,7 +95,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:talk-237071@quantum-hoop
-DTSTAMP:20261122T110151Z
+DTSTAMP:20261222T073734Z
 DTSTART;TZID=Europe/Warsaw:20270303T204500
 DTEND;TZID=Europe/Warsaw:20270303T220000
 SUMMARY:TALK: vs FRESH TEAM
